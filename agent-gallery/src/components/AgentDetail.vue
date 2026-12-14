@@ -5,7 +5,7 @@ import { usePrompt } from '../composables/usePrompt.js';
 const props = defineProps({
   agent: { type: Object, required: true }
 });
-const emit = defineEmits(['back']);
+const emit = defineEmits(['back', 'edit']);
 
 const {
   content,
@@ -47,6 +47,7 @@ watch(
         <span>←</span> 返回列表
       </button>
       <div class="detail-actions">
+        <button v-if="agent.custom" class="btn ghost" @click="emit('edit')">✏️ 编辑</button>
         <template v-if="!loading && !loadError">
           <button
             class="btn ghost toggle-btn"

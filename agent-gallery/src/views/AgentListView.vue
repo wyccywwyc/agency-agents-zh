@@ -38,13 +38,18 @@ const {
         {{ activeCategoryName }}
         <span class="result-count">{{ filteredAgents.length }}</span>
       </h2>
-      <button
-        v-if="search || activeCategory !== 'all'"
-        class="btn ghost clear-btn"
-        @click="clearFilters"
-      >
-        清除筛选
-      </button>
+      <div class="list-header-actions">
+        <button
+          v-if="search || activeCategory !== 'all'"
+          class="btn ghost clear-btn"
+          @click="clearFilters"
+        >
+          清除筛选
+        </button>
+        <RouterLink class="btn primary new-btn" :to="{ name: 'agent-new' }">
+          ＋ 新建智能体
+        </RouterLink>
+      </div>
     </div>
 
     <div v-if="filteredAgents.length" class="card-grid">

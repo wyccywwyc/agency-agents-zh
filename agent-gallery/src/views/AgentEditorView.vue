@@ -1,0 +1,180 @@
+<script setup>
+import { computed, ref, watch, watchEffect } from 'vue';
+import { useRouter } from 'vue-router';
+import { useAgents } from '../composables/useAgents.js';
+import {
+  findCustomAgentById,
+  removeCustomAgent,
+  saveCustomAgent
+} from '../composables/useCustomAgents.js';
+
+const props = defineProps({
+  id: { type: String, default: '' }
+});
+
+const router = useRouter();
+const { categories, activeCategory } = useAgents();
+
+const isEditing = computed(() => !!props.id);
+const target = computed(() => (props.id ? findCustomAgentById(props.id) : null));
+
+const error = ref('');
+const confirmingDelete = ref(false);
+let confirmTimer = null;
+
+const form = ref({
+  name: '',
+  emoji: '🧩',
+  category: '',
+  description: '',
+  prompt: ''
+});
+
+function resetForm() {
+  error.value = '';
+  confirmingDelete.value = false;
+  const agent = target.value;
+  if (agent) {
+    form.value = {
+      name: agent.name,
+      emoji: agent.emoji,
+      category: agent.category,
+      description: agent.description || '',
+      prompt: agent.prompt || ''
+    };
+    return;
+  }
+  form.value = {
+    name: '',
+    emoji: '🧩',
+    category: activeCategory.value !== 'all' ? activeCategory.value : categories.value[0]?.id || '',
+    description: '',
+    prompt: ''
+  };
+}
+
+resetForm();
+watch(() => props.id, resetForm);
+
+// 非自定义（或已删除）的 id 不允许进入编辑
+watchEffect(() => {
+  if (props.id && !target.value) router.replace({ name: 'agent-list' });
+});
+
+function onSave() {
+  const name = form.value.name.trim();
+  const prompt = form.value.prompt;
+
+  if (!name) {
+    error.value = '请填写智能体名称';
+    return;
+  }
+  if (!prompt.trim()) {
+    error.value = '请填写提示词内容';
+    return;
+  }
+
+  const category = categories.value.find((c) => c.id === form.value.category);
+  if (!category) {
+    error.value = '请选择所属分类';
+    return;
+  }
+
+  const record = saveCustomAgent({
+    id: target.value?.id || null,
+    name,
+    emoji: form.value.emoji.trim() || '🧩',
+    description: form.value.description.trim(),
+    prompt,
+    category: category.id,
+    categoryName: category.name,
+    categoryEmoji: category.emoji
+  });
+
+  router.replace({ name: 'agent-detail', params: { id: record.id } });
+}
+
+function onCancel() {
+  router.push({ name: 'agent-list' });
+}
+
+function onDelete() {
+  if (!target.value) return;
+  // 二次确认，避免误删（原生 confirm 在部分内嵌浏览器里会被拦截）
+  if (!confirmingDelete.value) {
+    confirmingDelete.value = true;
+    clearTimeout(confirmTimer);
+    confirmTimer = setTimeout(() => (confirmingDelete.value = false), 3000);
+    return;
+  }
+  clearTimeout(confirmTimer);
+  removeCustomAgent(target.value.id);
+  router.replace({ name: 'agent-list' });
+}
+</script>
+
+<template>
+  <section class="editor">
+    <header class="editor-header">
+      <button class="btn ghost" @click="onCancel">
+        <span>←</span> 返回列表
+      </button>
+      <h1>{{ isEditing ? '编辑智能体' : '新建智能体' }}</h1>
+    </header>
+
+    <form class="editor-form" @submit.prevent="onSave">
+      <div class="field-row">
+        <div class="field">
+          <label for="agent-name">名称 *</label>
+          <input id="agent-name" v-model="form.name" type="text" placeholder="例如：增长实验设计师" />
+        </div>
+        <div class="field field-emoji">
+          <label for="agent-emoji">图标</label>
+          <input id="agent-emoji" v-model="form.emoji" type="text" maxlength="4" placeholder="🧩" />
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="agent-category">所属分类 *</label>
+        <select id="agent-category" v-model="form.category">
+          <option v-for="c in categories" :key="c.id" :value="c.id">
+            {{ c.emoji }} {{ c.name }}
+          </option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label for="agent-desc">简介</label>
+        <textarea
+          id="agent-desc"
+          v-model="form.description"
+          rows="2"
+          placeholder="一句话说明这个智能体擅长什么"
+        ></textarea>
+      </div>
+
+      <div class="field">
+        <label for="agent-prompt">提示词（Markdown）*</label>
+        <textarea
+          id="agent-prompt"
+          v-model="form.prompt"
+          class="prompt-input"
+          rows="18"
+          spellcheck="false"
+          placeholder="# 角色&#10;&#10;你是一位……&#10;&#10;## 目标&#10;…"
+        ></textarea>
+        <span class="editor-hint">支持 Markdown 语法，保存后可在详情页预览与复制。</span>
+      </div>
+
+      <p v-if="error" class="field-error" role="alert">{{ error }}</p>
+
+      <div class="editor-actions">
+        <button v-if="isEditing" type="button" class="btn ghost danger-btn" @click="onDelete">
+          {{ confirmingDelete ? '再次点击确认删除' : '删除' }}
+        </button>
+        <button type="button" class="btn ghost" @click="onCancel">取消</button>
+        <button type="submit" class="btn primary">保存</button>
+      </div>
+    </form>
+  </section>
+</template>

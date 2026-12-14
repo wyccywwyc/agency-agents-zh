@@ -1,6 +1,7 @@
 import { computed, ref } from 'vue';
 import { renderMarkdown } from '../lib/markdown.js';
 import { findPromptLoader } from '../lib/prompt-loaders.js';
+import { findCustomAgent } from './useCustomAgents.js';
 
 // 已渲染的 HTML 缓存，返回列表再进同一详情时无需重新解析 Markdown
 const htmlCache = new Map();
@@ -33,6 +34,16 @@ export function usePrompt(agent) {
     loadError.value = false;
 
     const slug = agent.value?.slug;
+
+    // 自定义智能体的提示词存在本地，无需请求分片，也不做 HTML 缓存（可能被编辑）
+    const custom = findCustomAgent(slug);
+    if (custom) {
+      content.value = custom.prompt || '';
+      renderedHtml.value = renderMarkdown(content.value);
+      loading.value = false;
+      return;
+    }
+
     const loader = findPromptLoader(slug);
     if (!loader) {
       loadError.value = true;

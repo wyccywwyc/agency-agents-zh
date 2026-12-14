@@ -3,6 +3,8 @@ import AgentListView from '../views/AgentListView.vue';
 
 // 详情页按需加载：marked + highlight.js 体积较大，放到首屏之后再取
 const AgentDetailView = () => import('../views/AgentDetailView.vue');
+// 编辑器仅在有新建/编辑需求时加载
+const AgentEditorView = () => import('../views/AgentEditorView.vue');
 
 const routes = [
   {
@@ -14,6 +16,17 @@ const routes = [
     path: '/agent/:id',
     name: 'agent-detail',
     component: AgentDetailView,
+    props: true
+  },
+  {
+    path: '/new',
+    name: 'agent-new',
+    component: AgentEditorView
+  },
+  {
+    path: '/edit/:id',
+    name: 'agent-edit',
+    component: AgentEditorView,
     props: true
   },
   {

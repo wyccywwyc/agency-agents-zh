@@ -1,7 +1,21 @@
 import { computed, ref } from 'vue';
 import data from '../data/index.json';
+import { customAgents } from './useCustomAgents.js';
 
-const { agents, categories, total } = data;
+const { agents: builtInAgents, categories: baseCategories } = data;
+
+// 自定义智能体排在最前，其余沿用构建期生成的内置数据
+const allAgents = computed(() => [...customAgents.value, ...builtInAgents]);
+
+// 分类计数随自定义智能体动态变化，避免侧边栏数量与列表不一致
+const categories = computed(() =>
+  baseCategories.map((c) => ({
+    ...c,
+    count: allAgents.value.filter((a) => a.category === c.id).length
+  }))
+);
+
+const total = computed(() => allAgents.value.length);
 
 /**
  * 搜索词与分类筛选放在模块级单例里，
@@ -12,7 +26,7 @@ const activeCategory = ref('all');
 
 const filteredAgents = computed(() => {
   const kw = search.value.trim().toLowerCase();
-  return agents.filter((a) => {
+  return allAgents.value.filter((a) => {
     if (activeCategory.value !== 'all' && a.category !== activeCategory.value) return false;
     if (!kw) return true;
     return (
@@ -26,7 +40,7 @@ const filteredAgents = computed(() => {
 
 const activeCategoryName = computed(() => {
   if (activeCategory.value === 'all') return '全部智能体';
-  return categories.find((c) => c.id === activeCategory.value)?.name || '';
+  return categories.value.find((c) => c.id === activeCategory.value)?.name || '';
 });
 
 export function useAgents() {
@@ -40,11 +54,11 @@ export function useAgents() {
   }
 
   function findAgentById(id) {
-    return agents.find((a) => a.id === id) || null;
+    return allAgents.value.find((a) => a.id === id) || null;
   }
 
   return {
-    agents,
+    agents: allAgents,
     categories,
     total,
     search,

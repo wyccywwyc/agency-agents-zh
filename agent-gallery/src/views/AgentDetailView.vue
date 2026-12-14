@@ -29,6 +29,10 @@ function backToList() {
   router.push({ name: 'agent-list' });
 }
 
+function editAgent() {
+  router.push({ name: 'agent-edit', params: { id: props.id } });
+}
+
 function onGlobalKeydown(e) {
   if (e.key === 'Escape') backToList();
 }
@@ -41,5 +45,5 @@ onBeforeUnmount(() => {
 </script>
 
 <template>
-  <AgentDetail v-if="agent" :agent="agent" @back="backToList" />
+  <AgentDetail v-if="agent" :agent="agent" @back="backToList" @edit="editAgent" />
 </template>
