@@ -1,5 +1,6 @@
 import { marked } from 'marked';
-import hljs from 'highlight.js';
+// 只打包约 40 种常用语言，避免全量 highlight.js（190+ 语言）拖大详情分片
+import hljs from 'highlight.js/lib/common';
 
 function escapeHtml(str) {
   return str
@@ -17,12 +18,13 @@ marked.use({
   renderer: {
     code(token) {
       const text = typeof token === 'string' ? token : token.text;
-      const lang = typeof token === 'string' ? arguments[1] : token.lang;
-      const hasLang = lang && hljs.getLanguage(lang);
+      const lang = (typeof token === 'string' ? arguments[1] : token.lang) || '';
+      const hasLang = !!lang && hljs.getLanguage(lang);
       const highlighted = hasLang
         ? hljs.highlight(text, { language: lang, ignoreIllegals: true }).value
         : hljs.highlightAuto(text).value;
-      const label = hasLang ? lang : 'text';
+      // 未收录的语言也保留原始标注，避免显示成 text
+      const label = lang || 'text';
       return (
         '<div class="code-block">' +
         `<div class="code-block-bar"><span>${escapeHtml(label)}</span></div>` +

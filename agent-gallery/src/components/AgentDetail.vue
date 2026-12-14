@@ -1,72 +1,37 @@
 <script setup>
-import { ref, computed, watch, nextTick } from 'vue';
-import { renderMarkdown } from '../lib/markdown.js';
-
-// 提示词按需加载：每个智能体一个 JSON 分片，点开详情时才请求
-const promptLoaders = import.meta.glob('../data/prompts/*.json');
+import { nextTick, ref, toRef, watch } from 'vue';
+import { usePrompt } from '../composables/usePrompt.js';
 
 const props = defineProps({
   agent: { type: Object, required: true }
 });
 const emit = defineEmits(['back']);
 
+const {
+  content,
+  loading,
+  loadError,
+  renderedHtml,
+  charCount,
+  loadPrompt,
+  copyPrompt
+} = usePrompt(toRef(props, 'agent'));
+
 const showRaw = ref(false);
 const copied = ref(false);
 const bodyRef = ref(null);
-const content = ref('');
-const loading = ref(true);
-const loadError = ref(false);
 
-const renderedHtml = computed(() => renderMarkdown(content.value));
-const wordCount = computed(() => content.value.length);
-
-async function loadPrompt() {
-  loading.value = true;
-  loadError.value = false;
-  showRaw.value = false;
-  const loader = promptLoaders[`../data/prompts/${props.agent.slug}.json`];
-  if (!loader) {
-    loadError.value = true;
-    loading.value = false;
-    return;
-  }
-  try {
-    const mod = await loader();
-    content.value = mod.default.content;
-  } catch {
-    loadError.value = true;
-  } finally {
-    loading.value = false;
-  }
-}
-
-async function copyPrompt() {
-  const text = content.value;
-  try {
-    await navigator.clipboard.writeText(text);
-  } catch {
-    // 非安全上下文（http 非 localhost 等）下的兜底
-    const ta = document.createElement('textarea');
-    ta.value = text;
-    ta.style.position = 'fixed';
-    ta.style.opacity = '0';
-    document.body.appendChild(ta);
-    ta.select();
-    document.execCommand('copy');
-    document.body.removeChild(ta);
-  }
+async function onCopy() {
+  await copyPrompt();
   copied.value = true;
   setTimeout(() => (copied.value = false), 1800);
-}
-
-function onKeydown(e) {
-  if (e.key === 'Escape') emit('back');
 }
 
 watch(
   () => props.agent.id,
   async () => {
     copied.value = false;
+    showRaw.value = false;
     await nextTick();
     bodyRef.value?.scrollTo({ top: 0 });
     loadPrompt();
@@ -76,12 +41,7 @@ watch(
 </script>
 
 <template>
-  <section
-    class="detail"
-    :style="{ '--agent-color': agent.color }"
-    tabindex="0"
-    @keydown="onKeydown"
-  >
+  <section class="detail" :style="{ '--agent-color': agent.color }">
     <header class="detail-header">
       <button class="btn ghost back-btn" @click="emit('back')">
         <span>←</span> 返回列表
@@ -102,7 +62,7 @@ watch(
           >
             Markdown 源码
           </button>
-          <button class="btn primary copy-btn" :class="{ copied }" @click="copyPrompt">
+          <button class="btn primary copy-btn" :class="{ copied }" @click="onCopy">
             {{ copied ? '✓ 已复制' : '📋 复制提示词' }}
           </button>
         </template>
@@ -120,7 +80,7 @@ watch(
             <span v-if="agent.subCategory" class="tag sub-tag">{{ agent.subCategory }}</span>
             <code class="path-tag">{{ agent.path }}</code>
             <span v-if="!loading && !loadError" class="word-count">
-              {{ wordCount.toLocaleString() }} 字符
+              {{ charCount.toLocaleString() }} 字符
             </span>
           </div>
         </div>

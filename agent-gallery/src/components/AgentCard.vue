@@ -1,14 +1,30 @@
 <script setup>
-defineProps({
+import { RouterLink } from 'vue-router';
+
+const props = defineProps({
   agent: { type: Object, required: true }
 });
+
+// 悬停/聚焦即预取详情分片与提示词分片，点击后基本瞬时打开
+let prefetched = false;
+function prefetch() {
+  if (prefetched) return;
+  prefetched = true;
+  import('../views/AgentDetailView.vue').catch(() => {});
+  // 动态引用，避免分片索引进首屏包
+  import('../lib/prompt-loaders.js')
+    .then((m) => m.prefetchPrompt(props.agent.slug))
+    .catch(() => {});
+}
 </script>
 
 <template>
-  <article
+  <RouterLink
     class="agent-card"
     :style="{ '--agent-color': agent.color }"
-    tabindex="0"
+    :to="{ name: 'agent-detail', params: { id: agent.id } }"
+    @mouseenter="prefetch"
+    @focus="prefetch"
   >
     <div class="card-top">
       <div class="agent-avatar">{{ agent.emoji }}</div>
@@ -23,5 +39,5 @@ defineProps({
       <span class="view-hint">查看提示词</span>
       <span class="arrow">→</span>
     </div>
-  </article>
+  </RouterLink>
 </template>
