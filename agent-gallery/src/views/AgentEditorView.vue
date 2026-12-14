@@ -1,6 +1,6 @@
 <script setup>
-import { computed, ref, watch, watchEffect } from 'vue';
-import { useRouter } from 'vue-router';
+import { computed, onBeforeUnmount, onMounted, ref, watch, watchEffect } from 'vue';
+import { onBeforeRouteLeave, useRouter } from 'vue-router';
 import { useAgents } from '../composables/useAgents.js';
 import {
   findCustomAgentById,
@@ -22,6 +22,12 @@ const error = ref('');
 const confirmingDelete = ref(false);
 let confirmTimer = null;
 
+// 离开确认：表单有改动且未保存时，先弹窗确认
+const initialForm = ref(null);
+const allowLeave = ref(false);
+const showLeaveDialog = ref(false);
+let pendingPath = '';
+
 const form = ref({
   name: '',
   emoji: '🧩',
@@ -30,9 +36,42 @@ const form = ref({
   prompt: ''
 });
 
+const isDirty = computed(
+  () => !!initialForm.value && JSON.stringify(form.value) !== JSON.stringify(initialForm.value)
+);
+
+onBeforeRouteLeave((to) => {
+  if (allowLeave.value || !isDirty.value) return true;
+  pendingPath = to.fullPath;
+  showLeaveDialog.value = true;
+  return false;
+});
+
+function confirmLeave() {
+  allowLeave.value = true;
+  showLeaveDialog.value = false;
+  router.push(pendingPath || { name: 'agent-list' });
+}
+
+function cancelLeave() {
+  showLeaveDialog.value = false;
+}
+
+function onGlobalKeydown(e) {
+  if (e.key === 'Escape' && showLeaveDialog.value) cancelLeave();
+}
+
+onMounted(() => window.addEventListener('keydown', onGlobalKeydown));
+onBeforeUnmount(() => {
+  window.removeEventListener('keydown', onGlobalKeydown);
+  clearTimeout(confirmTimer);
+});
+
 function resetForm() {
   error.value = '';
   confirmingDelete.value = false;
+  showLeaveDialog.value = false;
+  allowLeave.value = false;
   const agent = target.value;
   if (agent) {
     form.value = {
@@ -42,15 +81,17 @@ function resetForm() {
       description: agent.description || '',
       prompt: agent.prompt || ''
     };
-    return;
+  } else {
+    form.value = {
+      name: '',
+      emoji: '🧩',
+      category: activeCategory.value !== 'all' ? activeCategory.value : categories.value[0]?.id || '',
+      description: '',
+      prompt: ''
+    };
   }
-  form.value = {
-    name: '',
-    emoji: '🧩',
-    category: activeCategory.value !== 'all' ? activeCategory.value : categories.value[0]?.id || '',
-    description: '',
-    prompt: ''
-  };
+  // 记录初始值，用于判断是否已填写/修改过
+  initialForm.value = { ...form.value };
 }
 
 resetForm();
@@ -91,6 +132,7 @@ function onSave() {
     categoryEmoji: category.emoji
   });
 
+  allowLeave.value = true;
   router.replace({ name: 'agent-detail', params: { id: record.id } });
 }
 
@@ -109,6 +151,7 @@ function onDelete() {
   }
   clearTimeout(confirmTimer);
   removeCustomAgent(target.value.id);
+  allowLeave.value = true;
   router.replace({ name: 'agent-list' });
 }
 </script>
@@ -176,5 +219,16 @@ function onDelete() {
         <button type="submit" class="btn primary">保存</button>
       </div>
     </form>
+
+    <div v-if="showLeaveDialog" class="modal-mask" @click.self="cancelLeave">
+      <div class="modal" role="dialog" aria-modal="true" aria-labelledby="leave-title">
+        <h2 id="leave-title">{{ isEditing ? '放弃未保存的修改？' : '关闭新建智能体页面？' }}</h2>
+        <p>当前填写的内容还没有保存，离开后不会保留。</p>
+        <div class="modal-actions">
+          <button type="button" class="btn ghost" @click="cancelLeave">继续编辑</button>
+          <button type="button" class="btn primary" @click="confirmLeave">离开并丢弃</button>
+        </div>
+      </div>
+    </div>
   </section>
 </template>

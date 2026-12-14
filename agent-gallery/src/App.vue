@@ -16,7 +16,7 @@ const navError = ref(false);
 router.onError(() => (navError.value = true));
 
 function backToList() {
-  if (!isDetail.value) return;
+  if (route.name === 'agent-list') return;
   router.push({ name: 'agent-list' });
 }
 
