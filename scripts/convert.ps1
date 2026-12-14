@@ -41,9 +41,9 @@ $OutDir    = if ($Out) { $Out } else { Join-Path $RepoRoot "integrations" }
 $Today     = Get-Date -Format "yyyy-MM-dd"
 
 $AgentDirs = @(
-    "academic","company","design","engineering","finance","game-development","hr","legal",
-    "marketing","paid-media","sales","product","project-management",
-    "supply-chain","testing","support","spatial-computing","specialized"
+    "academic","company","design","engineering","finance","game-development","gis","healthcare","hr","legal",
+    "marketing","paid-media","sales","product","project-management","research",
+    "security","supply-chain","testing","support","spatial-computing","specialized"
 )
 
 $ValidTools = @("antigravity","gemini-cli","opencode","cursor","trae","aider",

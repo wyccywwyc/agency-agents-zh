@@ -159,9 +159,9 @@ function Install-ClaudeCode {
     $dest = Join-Path $Home_ ".claude\agents"
     New-Item -ItemType Directory -Force -Path $dest | Out-Null
     $count = 0
-    foreach ($dir in @("academic","company","design","engineering","finance","game-development","hr","legal",
-                        "marketing","paid-media","sales","product","project-management",
-                        "supply-chain","testing","support","spatial-computing","specialized")) {
+    foreach ($dir in @("academic","company","design","engineering","finance","game-development","gis","healthcare","hr","legal",
+                        "marketing","paid-media","sales","product","project-management","research",
+                        "security","supply-chain","testing","support","spatial-computing","specialized")) {
         $dirPath = Join-Path $RepoRoot $dir
         if (-not (Test-Path $dirPath)) { continue }
         Get-ChildItem -Path $dirPath -Filter "*.md" -Recurse | ForEach-Object {
@@ -178,9 +178,9 @@ function Install-Copilot {
     New-Item -ItemType Directory -Force -Path $dest1 | Out-Null
     New-Item -ItemType Directory -Force -Path $dest2 | Out-Null
     $count = 0
-    foreach ($dir in @("academic","company","design","engineering","finance","game-development","hr","legal",
-                        "marketing","paid-media","sales","product","project-management",
-                        "supply-chain","testing","support","spatial-computing","specialized")) {
+    foreach ($dir in @("academic","company","design","engineering","finance","game-development","gis","healthcare","hr","legal",
+                        "marketing","paid-media","sales","product","project-management","research",
+                        "security","supply-chain","testing","support","spatial-computing","specialized")) {
         $dirPath = Join-Path $RepoRoot $dir
         if (-not (Test-Path $dirPath)) { continue }
         Get-ChildItem -Path $dirPath -Filter "*.md" -Recurse | ForEach-Object {
