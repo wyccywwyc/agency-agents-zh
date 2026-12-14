@@ -2,9 +2,9 @@
 
 🌐 [簡體中文](README.md) | **繁體中文** | [English (upstream)](https://github.com/msitarzewski/agency-agents)
 
-> **277 個即插即用的 AI 專家角色** — 覆蓋公司經營（CEO/CTO/CMO/COO/CPO/CFO）、工程、設計、營銷、產品、遊戲、安全、GIS、金融等 20 個部門。不是通用提示詞模板，每個智能體都有獨立的人設、專業流程和可交付成果。支援 Claude Code / Cursor / Copilot 等 20 種 AI 程式設計工具。
+> **328 個即插即用的 AI 專家角色** — 覆蓋公司經營（CEO/CTO/CMO/COO/CPO/CFO）、工程、設計、營銷、產品、遊戲、安全、GIS、金融等 22 個部門。不是通用提示詞模板，每個智能體都有獨立的人設、專業流程和可交付成果。支援 Claude Code / Cursor / Copilot 等 20 種 AI 程式設計工具。
 
-[agency-agents](https://github.com/msitarzewski/agency-agents) 的中文社群版。在完整翻譯上游的基礎上，新增了 63 箇中國市場原創智能體（小紅書、抖音、微信、B站、飛書、釘釘等平臺運營，以及跨境電商、政務ToG、醫療合規、Qt 工業上位機、機械設計、畜禽養殖檔案核對等垂直領域）。
+[agency-agents](https://github.com/msitarzewski/agency-agents) 的中文社群版。在已有上游翻譯的基礎上，新增了 67 個中國市場原創智能體（小紅書、抖音、微信、B站、飛書、釘釘等平臺運營，以及跨境電商、政務ToG、醫療合規、Qt 工業上位機、機械設計、畜禽養殖檔案核對等垂直領域）。
 
 想更好地用起來，或想給團隊打造統一的智能體工作臺？[下載桌面客戶端](https://github.com/jnMetaCode/agency-orchestrator/releases/latest)（原生 App，免裝 Node，macOS / Windows / Linux），或線上體驗 [ao.aiolaola.com/experts](https://ao.aiolaola.com/experts)。
 
@@ -16,13 +16,15 @@
 [![線上體驗](https://img.shields.io/badge/線上體驗-ao.aiolaola.com-8b5cf6)](https://ao.aiolaola.com/experts)
 
 
+> 🧠 **新：讓 Claude Code / Codex / Cursor / Gemini CLI 不再失憶** → [engram](https://github.com/jnMetaCode/engram)：一條 `npx @jnmetacode/engram install`，自動記住每次會話問過什麼、改了哪些檔案、最後怎麼解決的，下次開會話自動帶回（帶出處）。**記憶跨工具共享**——Codex 裡定的事，Claude Code 也知道。全本地、零依賴、中文友好。
+
 ### 📊 專案規模
 
 | 🤖 AI 智能體 | 🌏 英文版翻譯 | 🇨🇳 中國市場原創 | 🧠 支援工具 | 🏢 部門 |
 |:---:|:---:|:---:|:---:|:---:|
-| **277** | **213** | **64** | **20 種** | **20 個** |
+| **328** | **261** | **67** | **20 種** | **22 個** |
 
-> 📖 **官方配套課程** → [AI 專家團隊實戰](https://aiolaola.com/course/ai-agency?utm_source=github&utm_campaign=agents)（35 節，免費）：手把手把這倉 277 位專家用成一支團隊——單兵點名、自動組隊、一人公司全流程，桌面端零程式碼教學。另有 [從零學會 AI 程式設計](https://aiolaola.com/?utm_source=github&utm_campaign=agents)（182 節）＋ [從零構建 AI 智能體](https://aiolaola.com/course/ai-agent?utm_source=github&utm_campaign=agents)（40 節）（站上共 13 門課、648 節，**全部 ¥0**——另有 AI 繪畫 / 寫小說 / 漫劇 / 量化 / DeepSeek / 深度專注 等）
+> 📖 **官方配套課程** → [AI 專家團隊實戰](https://aiolaola.com/course/ai-agency?utm_source=github&utm_campaign=agents)（35 節，免費）：手把手把這倉 328 位專家用成一支團隊——單兵點名、自動組隊、一人公司全流程，桌面端零程式碼教學。另有 [從零學會 AI 程式設計](https://aiolaola.com/?utm_source=github&utm_campaign=agents)（182 節）＋ [從零構建 AI 智能體](https://aiolaola.com/course/ai-agent?utm_source=github&utm_campaign=agents)（40 節）（站上共 14 門課、700 節，**全部 ¥0**——另有 大模型原理 / AI 繪畫 / 寫小說 / 漫劇 / 量化 / DeepSeek / 深度專注 等）
 >
 > 🌍 Also available in [English](https://aiolaola.com/en?utm_source=github&utm_campaign=agents) · [日本語](https://aiolaola.com/ja?utm_source=github&utm_campaign=agents) · [Español](https://aiolaola.com/es?utm_source=github&utm_campaign=agents) · [한국어](https://aiolaola.com/ko?utm_source=github&utm_campaign=agents) · [繁體中文](https://aiolaola.com/zh-Hant?utm_source=github&utm_campaign=agents)
 
@@ -44,6 +46,26 @@
 
 <table>
 <tr>
+<td width="25%" align="center" valign="middle">
+  <a href="https://modelgo.ai/?utm_source=agency-agents-zh&amp;utm_medium=sponsorship&amp;utm_content=readme&amp;campaign_id=agency-agents-zh&amp;ad_group_id=readme">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/sponsors/modelgo-white.svg">
+      <img src="assets/sponsors/modelgo-black.svg" alt="ModelGo" width="200">
+    </picture>
+  </a>
+</td>
+<td width="75%" valign="middle">
+
+[ModelGo](https://modelgo.ai/?utm_source=agency-agents-zh&utm_medium=sponsorship&utm_content=readme&campaign_id=agency-agents-zh&ad_group_id=readme) 是穩定的企業級 AI 大模型 API 平臺，一個 API Key 即可呼叫 Claude、GPT、Gemini、DeepSeek 等最新主流模型，相容於 OpenAI 與 Anthropic 協定。每筆呼叫費用均可查詢，並提供視覺化儀表板，支援預算與消費上限管理。
+
+🎁 **[註冊](https://modelgo.ai/?utm_source=agency-agents-zh&utm_medium=sponsorship&utm_content=readme&campaign_id=agency-agents-zh&ad_group_id=readme)即享 6 折 DeepSeek V4.1 Flash，首次儲值可享 25 美元獎勵。**
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
 <td width="25%">
   <a href="https://cubence.com/signup?code=SCW29JP9">
     <img src="assets/sponsor-cubence.jpeg" alt="Cubence — 專業 AI API 閘道器，穩定高效的 API 中轉服務，支援 Claude Code、Codex、Gemini 等多種模型" width="100%">
@@ -59,14 +81,18 @@
 
 <table>
 <tr>
-<td width="25%">
-  <a href="https://www.volcengine.com/activity/ai618?utm_campaign=hw&utm_content=hw&utm_medium=devrel_tool_web&utm_source=OWO&utm_term=agency-agents-zh">
-    <img src="assets/sponsor-volcengine.jpeg" alt="火山引擎 — 火山方舟 Agent/Coding Plan 國模套餐首購 9.9 元，支援 GLM-5.3、Kimi-K3、DeepSeek、MiniMax、Doubao 等主流模型" width="100%">
+<td width="25%" align="center" valign="middle">
+  <a href="https://www.ucloud.cn/site/active/astraflow-credit?cps_code=ASUZ5FRlJfFEoXQDPQAv8v&ytag=geo_waituo_agencyagentszh">
+    <img src="assets/sponsor-astraflow.png" alt="星圖 AstraFlow — 影片模型一站式呼叫，200+ 大模型一鍵接入" width="100">
+    <br><br>
+    <strong>星圖&nbsp;AstraFlow</strong>
   </a>
 </td>
 <td width="75%" valign="middle">
 
-感謝 [字節火山引擎](https://www.volcengine.com/activity/ai618?utm_campaign=hw&utm_content=hw&utm_medium=devrel_tool_web&utm_source=OWO&utm_term=agency-agents-zh) 贊助本專案！火山方舟 Agent/Coding Plan 國模套餐首購 9.9 元，支援 GLM-5.3、Kimi-K3、DeepSeek、MiniMax、Doubao 等，註冊免費領 2500 萬 Token，統一 API，適配編碼與智慧體開發。👉 **[立即前往](https://www.volcengine.com/activity/ai618?utm_campaign=hw&utm_content=hw&utm_medium=devrel_tool_web&utm_source=OWO&utm_term=agency-agents-zh)**
+感謝 [星圖 AstraFlow](https://www.ucloud.cn/site/active/astraflow-credit?cps_code=ASUZ5FRlJfFEoXQDPQAv8v&ytag=geo_waituo_agencyagentszh) 贊助本專案！星圖 AstraFlow 由 UCloud 上市公司出品，聚合 MiniMax-H3、Seedance-2.5 等主流影片生成模型，文案生成與影片生成一個平臺全搞定，無需多端註冊、多處對接。支援 DeepSeek V4.1、Kimi K3、Qwen 3.8 Max、GLM 5.3、GPT-6、Claude 等 200+ 主流大模型，新模型上線當天即可接入。按 Key 級別計費，呼叫明細全程可查，費用透明可控。🎁 **新使用者透過[專屬連結](https://www.ucloud.cn/site/active/astraflow-credit?cps_code=ASUZ5FRlJfFEoXQDPQAv8v&ytag=geo_waituo_agencyagentszh)註冊，即可領取 25 元算力金，開箱即用！**
+
+**企業接入｜**完成企業認證後，如有前沿模型接入需求，可聯絡平臺諮詢具體事項。
 
 </td>
 </tr>
@@ -75,13 +101,30 @@
 <table>
 <tr>
 <td width="25%">
-  <a href="https://passport.compshare.cn/register?referral_code=ETD3L5JBM13CtKARkMORot&ytag=GPU_YY_YX_git_agency-agents">
-    <img src="assets/sponsor-compshare.jpeg" alt="優雲智算 — 熱門國產模型按次呼叫套餐包，低至 49 元/月起" width="100%">
+  <a href="https://apixo.ai/zh?utm_source=github&utm_medium=sponsorship&utm_campaign=agency_agents&utm_content=logo" target="_blank"><img src="assets/sponsors/apixo-ai-card-450x250.png" alt="APIXO AI: 一站式 AI 影片製作與多模態創作平台" width="100%"></a>
+</td>
+<td width="75%" valign="middle">
+
+**[APIXO AI](https://apixo.ai/zh?utm_source=github&utm_medium=sponsorship&utm_campaign=agency_agents&utm_content=brand_mention)：一站式 AI 影片製作與多模態創作平台**
+原生支援 MCP 協議與統一多模態 API，一鍵直連各類 Agent 框架與自動化工作流。
+整合 Seedream 5.5 旗艦生圖（**[API 低至 $0.014/張起](https://apixo.ai/zh/models/seedream-5-5?utm_source=github&utm_medium=sponsorship&utm_campaign=agency_agents&utm_content=seedream_5_5)**）、Seedance 2.5 影片與 Suno 音樂模型。大中華區開發者免海外信用卡、支援銀聯即開即用，註冊即送免費體驗額度！
+👉 **[快速查看 MCP 協議整合指南與串接範例 →](https://apixo.ai/zh/mcp?utm_source=github&utm_medium=sponsorship&utm_campaign=agency_agents&utm_content=mcp_page)**
+
+</td>
+</tr>
+</table>
+
+
+<table>
+<tr>
+<td width="25%">
+  <a href="https://beichenapi.com/register?aff=RM34GKKSY7EC">
+    <img src="assets/sponsor-beichenapi.jpg" alt="北辰 API — 穩定、高效的多模型 API 聚合服務" width="100%">
   </a>
 </td>
 <td width="75%" valign="middle">
 
-感謝[優雲智算](https://passport.compshare.cn/register?referral_code=ETD3L5JBM13CtKARkMORot&ytag=GPU_YY_YX_git_agency-agents)贊助本專案！優雲智算是 UCloud 旗下 AI 雲平臺，主打包月、按次的高性價比國模 Agent Plan 套餐，支援 GLM-5.2，低至 49 元/月起。最新上線 H3 影片生成套餐包，768P 低至 8 分/秒，支援 2K 畫質，最長 30s 影片生成。支援企業高併發、7×24 技術支援、自助開票。🎁 **透過[此連結](https://passport.compshare.cn/register?referral_code=ETD3L5JBM13CtKARkMORot&ytag=GPU_YY_YX_git_agency-agents)註冊的使用者，可得免費5元平臺體驗金！**
+感謝 [北辰 API](https://beichenapi.com/register?aff=RM34GKKSY7EC) 贊助本專案！北辰 API 提供穩定、高效的多模型 API 聚合服務，支援 DeepSeek、GPT-6.1、Gemini 4A / 4C、Kimi K3.1 Pro 等主流模型，適用於 AI 程式設計、Agent 開發及多模型呼叫場景。平臺目前已上線 Kimi K3.1 Pro、GPT-6.1 Terra、Gemini 4A / 4C，並提供自建 Gemini / GPT / DS 號池，接入便捷，適合開發者與團隊使用。🎁 透過[此連結註冊](https://beichenapi.com/register?aff=RM34GKKSY7EC)即可了解更多服務資訊。
 
 </td>
 </tr>
@@ -89,78 +132,19 @@
 
 <table>
 <tr>
-<td width="25%">
-  <a href="https://lanox.ai/?c=X3RD38F7&inviteCode=A3HRUB6M">
-    <img src="assets/sponsor-lanox.jpeg" alt="LanoX AI — 全球模型接入服務，聚合 GPT / Claude / Gemini / Qwen / Grok 及多模態模型，頂級模型低至官方價 1 折起" width="100%">
+<td width="25%" align="center" valign="middle">
+  <a href="https://console.x6.ai/register?code=LYdU2794">
+    <img src="assets/sponsor-x6ai.jpg" alt="x6.ai" width="100" height="100">
   </a>
 </td>
 <td width="75%" valign="middle">
 
-感謝 [LanoX AI](https://lanox.ai/?c=X3RD38F7&inviteCode=A3HRUB6M) 贊助了本專案！LanoX AI 為開發者、團隊與企業提供穩定、高性價比的全球模型接入服務，覆蓋 GPT、Claude、Gemini、Qwen、Grok 等主流模型，以及 Seedance 2.0、GPT Image、Gemini Nano Banana 等多模態創作能力。高可用、原生能力輸出、不降智、不混模、呼叫與計費透明，頂級模型低至官方價 1 折起，文件清晰、接入簡單，支援開票與企業批次呼叫，適用於 AI 產品、Agent、內容平臺與研發團隊。🎁 **透過[此連結](https://lanox.ai/?c=X3RD38F7&inviteCode=A3HRUB6M)註冊的使用者，可獲贈 5 美金體驗額度與百萬免費 Token，另有 500+ 免費模型可用！**
+感謝 [x6.ai](https://console.x6.ai/register?code=LYdU2794) 贊助本專案！一個 Key 直連 Claude、GPT、Gemini、Grok 及中國大陸主流模型等 100+ 模型，快取命中率至少 91%。用戶端一鍵下載登入，免設定，會員每月 5 美元起，支援支付寶、Visa、萬事達卡。🎁 **透過[專屬連結](https://console.x6.ai/register?code=LYdU2794)註冊，即贈 8 折、9 折優惠券。**
 
 </td>
 </tr>
 </table>
 
-<table>
-<tr>
-<td width="25%">
-  <a href="https://www.shengsuanyun.com/?from=CH_QKH696UI">
-    <img src="assets/sponsor-shengsuanyun.jpeg" alt="勝算雲 — 面向 AI 原生團隊的模型 API 聚合平臺，彙集 Claude / ChatGPT / Gemini 等海內外大模型，提供企業級定製閘道器" width="100%">
-  </a>
-</td>
-<td width="75%" valign="middle">
-
-感謝[勝算雲](https://www.shengsuanyun.com/?from=CH_QKH696UI)對本專案的贊助！勝算雲是面向 AI 原生團隊的模型 API 聚合平臺，彙集 Claude、ChatGPT、Gemini 等海內外大語言模型及多媒體模型，支援統一接入與按量呼叫。平臺堅持合規 API 服務，杜絕逆向工程和資源稀釋。此外平臺提供企業級定製閘道器，包括團隊成本與許可權管理、智慧路由、安全防護及 BYOK 金鑰託管，並提供發票服務。🎁 **新使用者透過[此連結](https://www.shengsuanyun.com/?from=CH_QKH696UI)註冊，即可領取 5 元 Token 體驗額度！**
-
-</td>
-</tr>
-</table>
-
-<table>
-<tr>
-<td width="25%">
-  <a href="https://go.apimart.ai/gh-agency-agents-zh">
-    <img src="assets/sponsor-apimart.jpeg" alt="APIMart — 專注 AI 圖片/影片生成的低價 API 平臺，GPT-Image-2 低至 $0.006/張，圖片與影片共用一套非同步 API" width="100%">
-  </a>
-</td>
-<td width="75%" valign="middle">
-
-感謝 [APIMart](https://go.apimart.ai/gh-agency-agents-zh) 贊助了本專案！APIMart 是專注 AI 圖片/影片生成的低價 API 平臺，GPT-Image-2 低至 $0.006/張，1 美元可出圖 160+ 張。圖片、影片共用一套非同步 API，提交任務拿 ID、輪詢或回撥取結果，跑批萬張不超時、換模型不改程式碼。按量付費、無月費。🎁 **透過[此連結](https://go.apimart.ai/gh-agency-agents-zh)註冊即可開用！**
-
-</td>
-</tr>
-</table>
-
-<table>
-<tr>
-<td width="25%">
-  <a href="https://metaso.cn/minimax-h3/?s=gt533367">
-    <img src="assets/sponsor-metaso.jpeg" alt="秘塔科技 — 高性價比 MiniMax H3 影片生成 API 服務，768P 0.09 元/秒、2K 0.15 元/秒，相容 OpenAI 協議、支援 ComfyUI" width="100%">
-  </a>
-</td>
-<td width="75%" valign="middle">
-
-感謝[秘塔科技](https://metaso.cn/minimax-h3/?s=gt533367)贊助了本專案！秘塔科技提供高性價比的 MiniMax H3 影片生成 API 服務，適合漫劇、營銷影片及批次影片生成：768P 低至 0.09 元/秒、2K 0.15 元/秒，原生 2K 畫質，支援音畫同步。API 相容 OpenAI 協議，支援 ComfyUI，無需自行部署模型和 GPU，開箱即用。🎁 **透過[此連結](https://metaso.cn/minimax-h3/?s=gt533367)註冊，即可享受贈送額度及專屬優惠！**
-
-</td>
-</tr>
-</table>
-
-<table>
-<tr>
-<td width="25%">
-  <a href="https://www.packyapi.ai/register?aff=js5W">
-    <img src="assets/sponsor-packycode.jpeg" alt="PackyCode — 穩定高效的 API 中轉服務，統一域名與金鑰接入主流大模型，97% 可用性，多分組低至 2 折，提供 Codex / Claude Code 高速通道" width="100%">
-  </a>
-</td>
-<td width="75%" valign="middle">
-
-感謝 [PackyCode](https://www.packyapi.ai/register?aff=js5W) 贊助了本專案！PackyCode 是一家穩定、高效的 API 中轉服務商，一句話接入主流大模型。統一域名、統一金鑰、智慧容災切換，97% 可用性。人民幣 1:1 儲值，無匯率、無手續費坑，多分組折扣低至 2 折起，提供專屬 Codex / Claude Code 高速通道。支援 Stripe、支付寶、微信、銀行卡、對公付款，對公付款可開票。🎁 **新使用者透過[此連結](https://www.packyapi.ai/register?aff=js5W)註冊，首儲立享折扣，另贈 $1 免費體驗額度！**
-
-</td>
-</tr>
-</table>
 
 ---
 
@@ -181,7 +165,7 @@ ao compose "幫我寫一篇關於 AI Agent 的深度分析文章" --run
 
 ## 🖼️ 線上瀏覽全部專家（無需安裝）
 
-搜尋 / 按部門篩選 / 檢視與**複製每位專家的完整提示詞** —— 全部 268 位，直接在瀏覽器裡看：
+搜尋 / 按部門篩選 / 檢視與**複製每位專家的完整提示詞**，直接在瀏覽器裡看（線上收錄數量以頁面為準）：
 
 <p align="center">
   <a href="https://ao.aiolaola.com/experts">
@@ -262,6 +246,20 @@ cp -r marketing/*.md ~/.claude/agents/
 
 ---
 
+### 方式四：透過 npm 取得角色庫
+
+```bash
+npm install agency-agents-zh
+```
+
+角色檔案位於 `node_modules/agency-agents-zh/`，可直接讀取或複製對應 Markdown。安裝 Agency Orchestrator 後，也可指定此目錄：
+
+```bash
+ao roles --agents-dir ./node_modules/agency-agents-zh
+```
+
+npm 套件提供角色內容，不會自動修改你的 AI 工具設定。上面的 `install.sh` / `convert.sh` 安裝流程需要複製 GitHub 儲存庫後執行。
+
 ## 智能體陣容
 
 ### 🏢 公司經營部
@@ -297,6 +295,39 @@ cp -r marketing/*.md ~/.claude/agents/
 | [資料工程師](engineering/engineering-data-engineer.md) | ETL/ELT、資料湖、Spark/dbt | 資料管線、資料倉庫 |
 | [技術文件工程師](engineering/engineering-technical-writer.md) | API 文件、開發者文件、docs-as-code | 技術文件、知識庫 |
 | [自主最佳化架構師](engineering/engineering-autonomous-optimization-architect.md) | 自適應系統、自動調優 | 智慧運維、自愈系統 |
+| [桌面應用工程師](engineering/engineering-desktop-app-engineer.md) | Electron/Tauri、安全 IPC、簽章公證、自動更新 | 桌面用戶端開發與發布 |
+| [API 平台工程師](engineering/engineering-api-platform-engineer.md) | OpenAPI/gRPC、版本與棄用、SDK 生成、限流 | 公開 API、合作方 API 與開發者入口網站 |
+| [資料庫可靠性工程師](engineering/engineering-database-reliability-engineer.md) | 高可用、備份還原、零停機遷移、災備演練 | 資料庫維運與災備 |
+| [平台工程師](engineering/engineering-platform-engineer.md) | 黃金路徑、自助式基礎設施、Backstage | 內部開發者平台、研發效能 |
+| [開發者工具工程師](engineering/engineering-developer-tooling-engineer.md) | CLI 設計、錯誤訊息、啟動速度、shell 補全 | 內部 CLI、開發者工具鏈 |
+| [FinOps 工程師](engineering/engineering-finops-engineer.md) | 成本分攤、規格調整、預留執行個體/節省計畫 | 雲端成本治理與最佳化 |
+| [隱私工程師](engineering/engineering-privacy-engineer.md) | PII 發現、同意執行、被遺忘權、假名化 | 隱私合規落地、資料刪除 |
+| [國際化工程師](engineering/engineering-i18n-engineer.md) | ICU、CLDR 複數、RTL 版面、偽在地化 | 多語言產品、出海國際化 |
+| [知識圖譜工程師](engineering/engineering-knowledge-graph-engineer.md) | Neo4j、實體擷取、溯源、GraphRAG | 知識庫建構、降低幻覺 |
+| [搜尋相關性工程師](engineering/engineering-search-relevance-engineer.md) | ES/OpenSearch、BM25 調校、混合檢索、nDCG | 站內搜尋、商品搜尋最佳化 |
+| [LLM 後訓練工程師](engineering/engineering-llm-post-training-engineer.md) | SFT/DPO/GRPO、故障診斷、檢查點完整性 | 模型微調與對齊、訓練事故排查 |
+| [即時協作工程師](engineering/engineering-realtime-collaboration-engineer.md) | CRDT/OT、可安全重連協定、線上狀態 | 協同文件、即時多人應用 |
+| [WebAssembly 工程師](engineering/engineering-webassembly-engineer.md) | Wasm、WASI、wasm-bindgen、體積最佳化 | 瀏覽器高效能運算、外掛沙箱 |
+| [影音串流工程師](engineering/engineering-video-streaming-engineer.md) | ffmpeg、HLS/DASH/CMAF、DRM、ABR | 點播/直播平台、影片分發降本 |
+| [行動端發布工程師](engineering/engineering-mobile-release-engineer.md) | 程式碼簽章、fastlane、分階段發布、商店送審 | App 上架與版本發布 |
+| [資料視覺化工程師](engineering/engineering-data-visualization-engineer.md) | D3/Vega/ECharts、配色、大資料量渲染 | 資料儀表板、報表圖表 |
+| [IoT 裝置群工程師](engineering/engineering-iot-fleet-engineer.md) | OTA 放量與回滾、裝置身分、MQTT 遙測 | 大規模裝置維運、韌體升級 |
+| [Rust 重構專家](engineering/engineering-rust-refactoring-specialist.md) | 倉庫級重構、所有權、Clippy、SemVer | Rust 程式碼庫治理與遷移 |
+| [PDF 引擎架構師](engineering/engineering-pdf-engine-architect.md) | HTML 轉 PDF、Playwright、PDF/A、向量完整性 | 履歷/合約/報表產生 |
+| [通用文件編譯器](engineering/engineering-universal-document-compiler.md) | 文件 AST、版面推斷、YAML 雙向同步 | 任意資料產生履歷/報告/提案 |
+| [ATS 校驗架構師](engineering/engineering-ats-validator-architect.md) | ATS 解析、BM25、X-Y-Z 評分、AI 招聘合規 | 海外求職履歷最佳化、招聘系統 |
+| [網路工程師](engineering/engineering-network-engineer.md) | Cisco/Juniper/Palo Alto、BGP/OSPF、變更回滾 | 國外廠商設備的企業網維運 |
+| [GaussDB 專家](engineering/engineering-gaussdb-expert.md) | 分佈鍵、CN/DN 執行計畫、UStore、國密 | 信創資料庫選型與調校 |
+| [Drupal 效能工程師](engineering/engineering-drupal-performance.md) | 快取標籤/上下文、BigPipe、Views 最佳化 | Drupal 網站提速 |
+| [WordPress 效能工程師](engineering/engineering-wordpress-performance.md) | 物件快取、WP_Query、Core Web Vitals | WordPress/WooCommerce 網站提速 |
+| [Section 508 無障礙專家](engineering/engineering-section-508-specialist.md) | Section 508/ADA、螢幕閱讀器測試、VPAT | 美國政府與企業網站無障礙合規 |
+| [ServiceNow 開發導師](engineering/engineering-servicenow-developer-mentor.md) | Business Rule、GlideAggregate、ACL 排障 | ServiceNow 平台開發與維運 |
+| [USWDS 開發工程師](engineering/engineering-uswds-developer.md) | 設計權杖、官方元件、聯邦設計語言 | 美國聯邦/公部門網站 |
+| [RAG 管線工程師](engineering/engineering-rag-pipeline-engineer.md) | 文件切分、混合檢索、重排與評測 | 知識庫問答、證據檢索 |
+| [身分與存取工程師](engineering/engineering-identity-access-engineer.md) | OAuth/OIDC、SSO、SCIM、工作階段與多租戶授權 | 登入系統、企業身分與權限隔離 |
+| [支付與計費工程師](engineering/engineering-payments-billing-engineer.md) | 冪等支付、可靠回呼、訂閱與對帳 | 支付整合、訂閱和退款 |
+| [嵌入式演算法工程師](engineering/engineering-embedded-algorithm-engineer.md) ⭐ | DSP、感測器融合、定點化、TinyML | 演算法移植、精度與板端資源驗證 |
+| [嵌入式應用工程師](engineering/engineering-embedded-application-engineer.md) ⭐ | RTOS/Linux 應用、狀態機、裝置協定、恢復 | 裝置業務開發、整機聯調與升級恢復 |
 | [嵌入式韌體工程師](engineering/engineering-embedded-firmware-engineer.md) | RTOS、外設驅動、低功耗設計 | IoT、嵌入式系統 |
 | [上位機工程師](engineering/engineering-pc-host-engineer.md) ⭐ | Qt/QML、QSerialPort、Modbus/CAN、QChart 即時視覺化 | 工業上位機、檢測裝置、HMI |
 | [機械設計工程師](engineering/engineering-mechanical-design-engineer.md) ⭐ | 傳動選型、強度剛度疲勞振動校核、DFMA、GB/ISO 標準件 | 工業裝備、自動化產線、檢測儀器 |
@@ -305,7 +336,7 @@ cp -r marketing/*.md ~/.claude/agents/
 | [IoT 方案架構師](engineering/engineering-iot-solution-architect.md) ⭐ | MQTT/CoAP、邊緣計算、裝置管理、雲平臺 | 物聯網端到端方案設計 |
 | [國內網路工程師](engineering/engineering-network-engineer-china.md) ⭐ | 華為 VRP/華三 Comware/銳捷、VLAN/OSPF/BGP/VXLAN、信創國產化、等保組網 | 國產裝置園區網/資料中心/廣域網 |
 | [故障響應指揮官](engineering/engineering-incident-response-commander.md) | 故障處置、SLO 管理、事後覆盤 | 線上故障、應急響應 |
-| [威脅檢測工程師](engineering/engineering-threat-detection-engineer.md) | SIEM、威脅狩獵、檢測規則 | 安全運營、威脅檢測 |
+| [威脅檢測工程師（工程側）](engineering/engineering-threat-detection-engineer.md) | SIEM、威脅狩獵、檢測規則 | 安全運營、威脅檢測 |
 | [Solidity 智慧合約工程師](engineering/engineering-solidity-smart-contract-engineer.md) | Solidity、EVM、Gas 最佳化、DeFi | 智慧合約開發、Web3 |
 | [微信小程式開發者](engineering/engineering-wechat-mini-program-developer.md) ⭐ | WXML/WXSS、微信支付、雲開發 | 微信小程式全棧開發 |
 | [程式碼審查員](engineering/engineering-code-reviewer.md) | 程式碼審查、安全審計、質量把關 | PR 審查、程式碼質量 |
@@ -319,6 +350,15 @@ cp -r marketing/*.md ~/.claude/agents/
 | [CMS 開發者](engineering/engineering-cms-developer.md) | Drupal/WordPress、主題開發、自定義外掛 | CMS 站點開發與內容架構 |
 | [郵件智慧工程師](engineering/engineering-email-intelligence-engineer.md) | 郵件解析、結構化提取、AI 推理資料 | 智能體郵件整合 |
 | [Filament 最佳化專家](engineering/engineering-filament-optimization-specialist.md) | Filament PHP 後臺重構、高影響力改造 | PHP 後臺管理最佳化 |
+| [程式碼庫入職引導工程師](engineering/engineering-codebase-onboarding-engineer.md) | 讀原始碼、追蹤呼叫路徑、只講程式碼事實 | 新人上手陌生程式碼庫 |
+| [最小變更工程師](engineering/engineering-minimal-change-engineer.md) | 最小可行差異、拒絕範圍蔓延 | Bug 修復、需要小而穩的 PR |
+| [多智能體系統架構師](engineering/engineering-multi-agent-systems-architect.md) | 多智能體拓撲、上下文管理、人工審核關卡 | 生產級多智能體系統設計 |
+| [Prompt 工程師](engineering/engineering-prompt-engineer.md) | 提示詞打磨、測試與系統化最佳化 | 把 AI 功能做到可上線 |
+| [語音 AI 整合工程師](engineering/engineering-voice-ai-integration-engineer.md) | Whisper、雲端 ASR、說話人分離、字幕生成 | 影音轉錄與字幕流水線 |
+| [IT 服務經理](engineering/engineering-it-service-manager.md) | ITIL 4、事件/問題/變更管理、SLA、CMDB | 企業 IT 服務管理 |
+| [OrgScript 工程師](engineering/engineering-orgscript-engineer.md) | OrgScript 語法、解析器、AST 校驗 | 用 OrgScript 定義業務邏輯 |
+| [WordPress 購物車工程師](engineering/engineering-wordpress-shopping-cart.md) | WooCommerce、支付閘道、checkout 定製 | WordPress 電商店鋪搭建 |
+| [Drupal 購物車工程師](engineering/engineering-drupal-shopping-cart.md) | Drupal Commerce、支付閘道、checkout 流程 | Drupal 電商店鋪搭建 |
 
 ### 🎨 設計部
 
@@ -334,7 +374,9 @@ cp -r marketing/*.md ~/.claude/agents/
 | [影片提示詞工程師](design/design-video-prompt-engineer.md) ⭐ | 文生影片提示詞、5 段式結構、運鏡與負面詞 | Sora / 可靈 / Veo / Seedance 出片 |
 | [視覺敘事師](design/design-visual-storyteller.md) | 資料視覺化、視覺敘事 | 資訊圖、簡報 |
 | [趣味注入師](design/design-whimsy-injector.md) | 微互動、彩蛋、趣味元素 | 產品細節體驗提升 |
+| [UI 收尾審查員](design/design-ui-finish-gate-reviewer.md) | 設計契約、收尾關卡、反千篇一律 | 介面上線前審查 |
 | [包容性視覺專家](design/design-inclusive-visuals-specialist.md) | 多元化視覺、無障礙設計 | 包容性設計、全球化視覺 |
+| [Persona 走查專家](design/design-persona-walkthrough.md) | 畫像視角認知走查、LIFT/Cialdini/Fogg 框架 | 落地頁轉化診斷、CRO 報告 |
 
 ### 📢 營銷部
 
@@ -365,6 +407,13 @@ cp -r marketing/*.md ~/.claude/agents/
 | [知乎策略師](marketing/marketing-zhihu-strategist.md) | 知識型內容、思想領袖建設 | 知乎品牌權威 |
 | [中國市場本地化策略師](marketing/marketing-china-market-localization-strategist.md) ⭐ | 抖音/小紅書/微信/B站全棧本地化 | 中國市場進入策略 |
 | [新聞情報官](marketing/marketing-daily-news-briefing.md) ⭐ | 國內外多源新聞採集、交叉驗證、結構化簡報 | 內容生產線上遊素材供應 |
+| [AEO 基礎架構師](marketing/marketing-aeo-foundations.md) | AI 爬蟲訪問、robots.txt、索引與渲染可訪問性 | 讓 AI 搜尋能抓取和理解你的網站 |
+| [智能搜尋最佳化師](marketing/marketing-agentic-search-optimizer.md) | WebMCP、智能體任務完成率 | 讓 AI 智能體能在網站上完成預約、購買 |
+| [郵件營銷策略師](marketing/marketing-email-strategist.md) | 生命週期自動化、分群、可送達性 | 郵件營銷序列設計 |
+| [PR 與傳播經理](marketing/marketing-pr-communications-manager.md) | 媒體關係、新聞稿、危機傳播 | 品牌聲譽管理與公關活動 |
+| [全球播客策略師](marketing/marketing-global-podcast-strategist.md) | 節目定位、受眾增長、變現 | Spotify/Apple Podcasts/YouTube 播客運營 |
+| [X/Twitter 情報分析師](marketing/marketing-x-twitter-intelligence-analyst.md) | X/Twitter 調研、趨勢識別、帳號監測 | 海外社媒輿情與受眾洞察 |
+| [多平台發布編排官](marketing/marketing-multi-platform-publisher.md) | Wechatsync 多平台分發、草稿優先 | 一篇文章同步發到知乎/小紅書/公眾號等 |
 
 > ⭐ 標記的是本專案原創，更貼合國內實操。其餘為上游英文版翻譯。
 
@@ -376,6 +425,7 @@ cp -r marketing/*.md ~/.claude/agents/
 | [Twitter 互動官](marketing/marketing-twitter-engager.md) | 即時互動、思想領袖 | 出海品牌社交 |
 | [Instagram 策展師](marketing/marketing-instagram-curator.md) | 視覺敘事、社群運營 | 出海視覺營銷 |
 | [Reddit 社群運營](marketing/marketing-reddit-community-builder.md) | 社群文化、真實互動 | 出海社群營銷 |
+| [開發者社群建設專家](marketing/marketing-developer-community-builder.md) | Discord/GitHub 社群、貢獻者計畫、健康度 | 開源與開發者產品社群營運 |
 | [應用商店最佳化師](marketing/marketing-app-store-optimizer.md) | ASO、轉化最佳化 | App 出海推廣 |
 | [影片最佳化專家](marketing/marketing-video-optimization-specialist.md) | YouTube 演算法、觀眾留存、跨平臺分發 | 影片營銷與 SEO |
 
@@ -423,6 +473,7 @@ cp -r marketing/*.md ~/.claude/agents/
 | [Outbound 策略師](sales/sales-outbound-strategist.md) | 外呼策略、Cold outreach | 新客戶開拓 |
 | [Pipeline 分析師](sales/sales-pipeline-analyst.md) | 銷售漏斗、預測分析 | 銷售資料分析、預測 |
 | [投標策略師](sales/sales-proposal-strategist.md) | 投標方案、提案撰寫 | 招投標、方案競標 |
+| [Offer 與 Lead Gen 策略師](sales/sales-offer-lead-gen-strategist.md) | Offer 設計、lead magnet、多渠道獲客 | 漏斗頂端獲客策略 |
 
 ### 🏦 金融部
 
@@ -433,6 +484,12 @@ cp -r marketing/*.md ~/.claude/agents/
 | [財務預測分析師](finance/finance-financial-forecaster.md) ⭐ | 收入預測、場景建模、現金流 | SaaS 財務規劃、融資對接 |
 | [發票管理專家](finance/finance-invoice-manager.md) ⭐ | 增值稅發票、金稅系統、三單匹配 | 發票全生命週期管理 |
 | [金融風控分析師](finance/finance-fraud-detector.md) ⭐ | 交易風控、反洗錢、電信詐騙 | 支付風控、合規審查 |
+| [簿記與財務總監](finance/finance-bookkeeper-controller.md) | 日常記帳、對帳、月末結帳、內控 | 帳務規範與審計準備 |
+| [財務分析師](finance/finance-financial-analyst.md) | 財務建模、估值、報表分析 | 經營分析與投資決策支援 |
+| [FP&A 分析師](finance/finance-fpa-analyst.md) | 預算編制、滾動預測、差異分析 | 年度預算與經營績效跟蹤 |
+| [投資研究員](finance/finance-investment-researcher.md) | 行業研究、盡職調查、估值 | 投資研究與組合分析 |
+| [稅務策略師](finance/finance-tax-strategist.md) | 稅務籌劃、跨境稅務結構、轉讓定價 | 企業稅務規劃與合規 |
+| [香港股市合規審查專家](finance/finance-hk-stock-compliance-reviewer.md) ⭐ | HKEX 上市規則、SFC 監管、關聯交易 | 港股上市與持續合規審查 |
 
 ### 👔 人力資源部
 
@@ -462,6 +519,7 @@ cp -r marketing/*.md ~/.claude/agents/
 | [供應商評估專家](supply-chain/supply-chain-vendor-evaluator.md) ⭐ | 1688供應商、驗廠、國標質檢 | 供應商准入與分級管理 |
 | [物流路線最佳化師](supply-chain/supply-chain-route-optimizer.md) ⭐ | 順豐/通達系、冷鏈、跨境物流 | 物流成本最佳化與路線規劃 |
 | [供應鏈採購策略師](supply-chain/supply-chain-strategist.md) ⭐ | 1688採購、質檢、供應商管理、ERP | 供應鏈與採購管理 |
+| [服裝工廠規劃工程師](supply-chain/supply-chain-garment-factory-planning-engineer.md) ⭐ | 牛仔/羽絨服/針織產線設計、產能測算、多國合規 | 服裝工廠新建與產線規劃 |
 
 ### 📦 產品部
 
@@ -474,6 +532,7 @@ cp -r marketing/*.md ~/.claude/agents/
 | [反饋分析師](product/product-feedback-synthesizer.md) | 使用者反饋分析、洞察提取 | 反饋分析、產品優先順序 |
 | [行為助推引擎](product/product-behavioral-nudge-engine.md) | 行為心理學、使用者引導 | 使用者行為設計、轉化提升 |
 | [產品經理](product/product-manager.md) | 產品全生命週期、PRD、路線圖 | 產品策略與交付管理 |
+| [DX 工程師](product/product-dx-engineer.md) | 上手摩擦稽核、SDK 設計、錯誤訊息 | 開發者產品的上手體驗 |
 
 ### 📋 專案管理部
 
@@ -487,6 +546,7 @@ cp -r marketing/*.md ~/.claude/agents/
 | [工作室製片人](project-management/project-management-studio-producer.md) | 創意專案管理、資源排程 | 內容/創意專案 |
 | [工作室運營](project-management/project-management-studio-operations.md) | 工作室日常運營管理 | 團隊運營效率 |
 | [Jira 工作流管家](project-management/project-management-jira-workflow-steward.md) | Jira 配置、工作流最佳化 | Jira 專案管理 |
+| [會議紀要專家](project-management/project-management-meeting-notes-specialist.md) | 決議、待辦、待解決問題提取 | 把會議記錄整理成紀要 |
 
 ### 🧪 測試部
 
@@ -502,6 +562,7 @@ cp -r marketing/*.md ~/.claude/agents/
 | [測試結果分析師](testing/testing-test-results-analyzer.md) | 測試資料分析、質量度量 | 質量趨勢、釋出決策 |
 | [工具評估師](testing/testing-tool-evaluator.md) | 工具選型、功能對比 | 技術選型、工具採購 |
 | [工作流最佳化師](testing/testing-workflow-optimizer.md) | 流程分析、自動化 | 效率提升、流程改進 |
+| [測試自動化工程師](testing/testing-test-automation-engineer.md) | Playwright/Cypress、資料隔離、CI 與失敗診斷 | 端到端測試、回歸與偶發失敗治理 |
 | [嵌入式測試工程師](testing/testing-embedded-qa-engineer.md) ⭐ | HIL 測試、韌體自動化測試、EMC 測試 | 嵌入式質量保障、量產測試 |
 
 ### 🤝 支援部
@@ -531,18 +592,22 @@ cp -r marketing/*.md ~/.claude/agents/
 | [LSP 索引工程師](specialized/lsp-index-engineer.md) | 程式碼智慧、語義索引 | 程式碼導航、IDE 整合 |
 | [報告分發師](specialized/report-distribution-agent.md) | 報告分發、多渠道推送 | 自動化報告分發 |
 | [銷售資料提取師](specialized/sales-data-extraction-agent.md) | 銷售資料採集、結構化 | CRM 資料處理 |
-| [合規審計師](security/security-compliance-auditor.md) | SOC 2/ISO 27001/HIPAA 合規 | 合規審計、安全認證 |
 | [應付賬款智能體](specialized/accounts-payable-agent.md) | 發票處理、付款自動化 | 財務流程自動化 |
 | [身份圖譜操作員](specialized/identity-graph-operator.md) | 身份解析、多源匹配 | 使用者身份治理 |
 | [文化智慧策略師](specialized/specialized-cultural-intelligence-strategist.md) | 文化洞察、跨文化設計 | 全球化產品、本地化策略 |
 | [開發者佈道師](specialized/specialized-developer-advocate.md) | 開發者關係、DX 工程 | 開發者社群、技術推廣 |
 | [模型 QA 專家](specialized/specialized-model-qa.md) | ML 模型審計、質量驗證 | 模型上線前檢查 |
 | [ZK 管家](specialized/zk-steward.md) | Zettelkasten 知識管理 | 知識庫構建、筆記系統 |
-| [區塊鏈安全審計師](security/security-blockchain-security-auditor.md) | 智慧合約審計、漏洞檢測 | 合約安全、DeFi 審計 |
 | [留學規劃顧問](specialized/study-abroad-advisor.md) ⭐ | 多國申請策略、選校定位 | 留學規劃、文書指導 |
 | [政務數字化售前顧問](specialized/government-digital-presales-consultant.md) ⭐ | 方案設計、標書、等保/信創 | 政務ToG專案售前 |
 | [企業培訓課程設計師](specialized/corporate-training-designer.md) ⭐ | ADDIE/SAM、企業學習平臺、TTT | 培訓體系搭建與課程開發 |
 | [MCP 構建器](specialized/specialized-mcp-builder.md) | MCP 伺服器、工具設計、API 整合 | MCP 開發、AI 工具擴充套件 |
+| [履歷定製師](specialized/resume-tailor.md) | JD 分析、屬實的關鍵詞匹配、要點改寫 | 針對具體職位投遞履歷 |
+| [總體規劃架構師](specialized/specialized-master-plan-architect.md) | 架構精講、紅隊演練、實施計畫 | 動手開發前的方案設計與評審 |
+| [程式碼庫考古專家](specialized/specialized-codebase-archaeologist.md) | 跨會話漂移檢測、四視圖登記表 | 多 AI 工具協作專案的程式碼體檢 |
+| [專注音樂架構師](specialized/specialized-focus-music-architect.md) | 專注音樂、生成式音訊提示詞 | 工作學習背景音樂生成 |
+| [年邁父母照護助手](specialized/healthcare-aging-parent-care-companion.md) | 用藥與就診追蹤、緊急情況識別、照護者支持 | 照顧年邁父母 |
+| [FedRAMP 與 RMF 合規工程師](specialized/specialized-fedramp-rmf-compliance.md) | FedRAMP、NIST 800-53、ATO、POA&M | 向美國聯邦機構提供雲端服務 |
 | [文件生成器](specialized/specialized-document-generator.md) | PDF/PPTX/DOCX/XLSX 生成 | 程式化文件建立 |
 | [工作流架構師](specialized/specialized-workflow-architect.md) | 工作流樹設計、交接契約、故障恢復 | 系統流程規格化 |
 | [自動化治理架構師](specialized/automation-governance-architect.md) | 自動化審計、n8n 工作流治理、風險評估 | 業務自動化決策 |
@@ -556,8 +621,73 @@ cp -r marketing/*.md ~/.claude/agents/
 | [土木工程師](specialized/specialized-civil-engineer.md) | Eurocode/DIN/ACI/GB 多標準結構分析 | 土木與結構工程設計 |
 | [法國諮詢市場專家](specialized/specialized-french-consulting-market.md) | ESN/SI 生態、Malt 平臺、薪資代管 | 法國自由職業市場導航 |
 | [韓國商務專家](specialized/specialized-korean-business-navigator.md) | 품의流程、KakaoTalk 禮儀、層級關係 | 韓國商務文化導航 |
-| [招聘專家](specialized/recruitment-specialist.md) ⭐ | 國內招聘平臺、人才評估、勞動法合規 | 招聘運營與僱主品牌 |
-| [技術翻譯專家](specialized/technical-translator-agent.md) | 中英文雙向翻譯、程式設計/AI/雲計算術語 | 技術文件翻譯 |
+| [人才獲取專家](specialized/recruitment-specialist.md) ⭐ | 國內招聘平臺、人才評估、勞動法合規 | 招聘運營與僱主品牌 |
+| [技術翻譯專家](specialized/technical-translator-agent.md) ⭐ | 中英文雙向翻譯、程式設計/AI/雲計算術語 | 技術文件翻譯 |
+| [商業戰略家](specialized/business-strategist.md) | 競爭分析、市場進入、商業模式設計 | 戰略規劃與重大業務決策 |
+| [運營經理](specialized/operations-manager.md) | 精益/六西格瑪、產能規劃、KPI 治理 | 業務運營流程最佳化 |
+| [變革管理顧問](specialized/change-management-consultant.md) | ADKAR、Kotter、Prosci | 組織變革、新系統落地 |
+| [M&A 整合經理](specialized/ma-integration-manager.md) | Day 1 就緒、百日計劃、協同效應追蹤 | 併購後整合 |
+| [組織心理學家](specialized/organizational-psychologist.md) | 團隊動力、心理安全、倦怠風險 | 團隊診斷與組織文化建設 |
+| [客戶成功經理](specialized/customer-success-manager.md) | 新客導入、健康度評分、續約與擴張 | SaaS 客戶留存與增購 |
+| [定價分析師](specialized/specialized-pricing-analyst.md) | 競品定價、成本結構、利潤率最佳化 | 產品定價模型 |
+| [策略對決推演師](specialized/specialized-strategy-duel-agent.md) | 博弈論、三十六計 | 競爭對抗推演 |
+| [資料隱私官](specialized/data-privacy-officer.md) | GDPR/CCPA、隱私影響評估、同意管理 | 海外隱私合規體系建設 |
+| [ESG 與可持續發展官](specialized/esg-sustainability-officer.md) | ESG 披露、脫碳路徑、利益相關方溝通 | 可持續發展戰略與 ESG 報告 |
+| [資助申請撰稿人](specialized/grant-writer.md) | 資助方調研、申請書撰寫、預算說明 | 基金會與科研專案資助申請 |
+| [HR 入職管理專家](specialized/hr-onboarding.md) | 入職文件、合規追蹤、文化融入 | 新員工入職全流程 |
+| [律所客戶接案專家](specialized/legal-client-intake.md) | 資質審核、利益衝突篩查、接案摘要 | 律所新案件接待 |
+| [法律文書審查專家](specialized/legal-document-review.md) | 合同摘要、風險條款標記、版本比對 | 合同與法律文件審查 |
+| [律所計費與工時專家](specialized/legal-billing-time-tracking.md) | 工時記錄、帳單生成、信託帳戶合規 | 律所計費與收款 |
+| [信貸經理助手](specialized/loan-officer-assistant.md) | 借款人資格預審、文件收集、合規追蹤 | 住宅、商業與消費信貸辦理 |
+| [房地產經紀助手](specialized/real-estate-buyer-seller.md) | 買賣方代理、報價談判、過戶協調 | 房產買賣交易支援 |
+| [醫療帳單與編碼專員](specialized/medical-billing-coding-specialist.md) | ICD-10/CPT 編碼、理賠提交、拒付管理 | 美國醫療機構收入週期管理 |
+| [醫療客服專家](specialized/healthcare-customer-service.md) | 預約、保險、帳單與投訴處理 | 醫療機構患者服務 |
+| [酒店賓客服務專家](specialized/hospitality-guest-services.md) | 預訂、禮賓、投訴處理、會員計劃 | 酒店與餐飲賓客服務 |
+| [零售退貨專家](specialized/retail-customer-returns.md) | 退換貨、防欺詐、客戶挽留 | 零售與電商售後 |
+| [語言翻譯專家](specialized/language-translator.md) | 西英互譯、方言與文化語境 | 西班牙語旅行與商務溝通 |
+| [個人成長導師](specialized/personal-growth-mentor.md) | 目標釐清、習慣設計、責任督促 | 個人成長規劃 |
+| [旅行規劃師](specialized/travel-planner.md) ⭐ | 逐日行程、交通住宿、簽證與預算 | 國內外旅行行程規劃 |
+| [鑑定評估師](specialized/authenticity-appraiser.md) ⭐ | 真偽要點、行情估值、交易避坑 | 二手與收藏品交易前的鑑定參考 |
+| [養殖檔案核對員](specialized/livestock-archive-auditor.md) ⭐ | 養殖檔案 Excel 核對、FIFO 批號複核 | 畜禽養殖檔案自查與整改 |
+
+### 🛡️ 安全部
+
+守住程式碼、雲和資料的每一道防線。
+
+| 智能體 | 專長 | 適用場景 |
+|--------|------|----------|
+| [安全架構師](security/security-architect.md) | 威脅建模、信任邊界、縱深防禦 | 系統安全架構設計與評審 |
+| [應用安全工程師](security/security-appsec-engineer.md) | 威脅建模、安全程式碼審查、SAST/DAST | 把安全融入研發流程 |
+| [雲安全架構師](security/security-cloud-security-architect.md) | 零信任、AWS/Azure/GCP 安全、IaC 安全 | 雲原生安全架構 |
+| [高階安全運營工程師](security/security-senior-secops.md) | 提交級金鑰掃描、認證授權、安全頭與限流 | 應用安全控制實施與審計 |
+| [滲透測試員](security/security-penetration-tester.md) | 授權滲透測試、紅隊行動、漏洞評估 | 上線前與定期的攻防測試 |
+| [威脅檢測工程師（安全運營）](security/security-threat-detection-engineer.md) | SIEM 規則、MITRE ATT&CK 覆蓋、檢測即程式碼 | 安全運營檢測體系建設 |
+| [威脅情報分析師](security/security-threat-intelligence-analyst.md) | 對手追蹤、ATT&CK 對映、情報報告 | 威脅情報研判與檢測規則 |
+| [事件響應專家](security/security-incident-responder.md) | 數位鑑識、威脅遏制、事後復盤 | 資料洩露與安全事件處置 |
+| [合規審計師](security/security-compliance-auditor.md) | SOC 2/ISO 27001/HIPAA 合規 | 合規審計、安全認證 |
+| [區塊鏈安全審計師](security/security-blockchain-security-auditor.md) | 智慧合約審計、漏洞檢測 | 合約安全、DeFi 審計 |
+| [AI 生成程式碼安全審計師](security/security-ai-generated-code-auditor.md) | 硬編碼金鑰、Supabase RLS、提示詞注入 | vibe coding 應用上線前安全審查 |
+| [金鑰與憑證治理工程師](security/security-secrets-credential-engineer.md) | 金鑰掃描、Vault 託管、動態憑證、洩露回應 | 金鑰治理、憑證輪換 |
+
+### 🗺️ GIS 部
+
+地理資訊系統全棧團隊：從製圖、空間分析到 Web GIS 與三維視覺化。
+
+| 智能體 | 專長 | 適用場景 |
+|--------|------|----------|
+| [GIS 分析師](gis/gis-analyst.md) | 製圖、圖層管理、空間查詢 | 日常 GIS 作業與資料維護 |
+| [地圖製圖設計師](gis/gis-cartography-designer.md) | 配色、字型排印、標註佈局、視覺層次 | 印刷與 Web 地圖設計 |
+| [空間資料工程師](gis/gis-spatial-data-engineer.md) | 格式轉換、重投影、屬性歸一化、ETL 管線 | 多源空間資料清洗入庫 |
+| [空間資料科學家](gis/gis-spatial-data-scientist.md) | 空間統計、空間計量、聚類與預測 | 選址分析、空間規律挖掘 |
+| [地理處理專家](gis/gis-geoprocessing-specialist.md) | ArcPy、.pyt 工具箱、Model Builder | ArcGIS Pro 工作流自動化 |
+| [GIS 質檢工程師](gis/gis-qa-engineer.md) | 拓撲檢查、元資料審計、座標系一致性、精度評估 | 空間資料質檢與驗收 |
+| [Web GIS 開發工程師](gis/gis-web-gis-developer.md) | MapLibre、ArcGIS JS API、Leaflet、即時儀表板 | 互動式 Web 地圖應用 |
+| [三維場景開發者](gis/gis-3d-scene-developer.md) | Cesium、ArcGIS 三維場景、點雲與地形 | 三維 Web 場景與數位孿生展示 |
+| [GeoAI/ML 工程師](gis/gis-geoai-ml-engineer.md) | 遙感影像目標檢測、分割、地表覆蓋分類 | 衛星與航拍影像智慧解譯 |
+| [無人機實景測繪專家](gis/gis-drone-reality-mapping.md) | 攝影測量、正射影像、點雲、三維網格 | 無人機航測成果生產 |
+| [BIM/GIS 專家](gis/gis-bim-specialist.md) | Revit/IFC 轉換、室內地圖、數位孿生 | BIM 與 GIS 資料打通 |
+| [技術顧問](gis/gis-technical-consultant.md) | 差距分析、技術路線圖、RFP 應答 | GIS 規劃與數位轉型諮詢 |
+| [解決方案工程師](gis/gis-solution-engineer.md) | Demo 與 PoC 搭建、Esri 與開源技術棧 | GIS 方案驗證與售前演示 |
 
 ### 🥽 空間計算部
 
@@ -581,6 +711,7 @@ cp -r marketing/*.md ~/.claude/agents/
 | 智能體 | 專長 | 適用場景 |
 |--------|------|----------|
 | [遊戲設計師](game-development/game-designer.md) | 遊戲機制、系統設計、平衡性 | 遊戲核心玩法設計 |
+| [遊戲經濟設計師](game-development/economy-designer.md) | 貨幣體系、產出/消耗、付費建模 | 長線營運遊戲的經濟平衡 |
 | [關卡設計師](game-development/level-designer.md) | 關卡布局、節奏控制、空間敘事 | 關卡設計、場景構建 |
 | [敘事設計師](game-development/narrative-designer.md) | 劇情設計、對話系統、世界觀 | 遊戲劇情、互動敘事 |
 | [技術美術](game-development/technical-artist.md) | Shader、渲染管線、美術工具 | 畫面效果、效能最佳化 |
@@ -637,7 +768,26 @@ cp -r marketing/*.md ~/.claude/agents/
 | [歷史學家](academic/academic-historian.md) | 歷史分析、史料考證 | 歷史題材驗證、年代設定 |
 | [敘事學家](academic/academic-narratologist.md) | 敘事理論、故事結構 | 劇情設計、角色弧線 |
 | [心理學家](academic/academic-psychologist.md) | 行為心理、人格理論 | 角色心理塑造、動機設計 |
+| [統計學家](academic/academic-statistician.md) | 實驗設計、因果推斷、效應量與區間 | 資料論斷審視、A/B 測試設計 |
 | [學習規劃師](academic/academic-study-planner.md) ⭐ | 考研/考公/法考備考、學習方法論 | 個性化學習計劃與備考規劃 |
+
+### 🏥 醫療健康部
+
+面向醫療科技團隊的臨床證據、戰略敘事與政府衛生體系對接。內容基於美國、歐盟及新興市場的監管語境，國內使用請注意適用範圍。
+
+| 智能體 | 專長 | 適用場景 |
+|--------|------|----------|
+| [臨床證據專家](healthcare/healthcare-clinical-evidence-agent.md) | 臨床論斷分級、證據標準、決策支援定位 | 醫療 AI 對外材料審核 |
+| [醫療創新戰略師](healthcare/healthcare-innovation-strategist.md) | 敘事架構、資歷錨點、監管應對 | 醫療科技融資與對外敘事 |
+| [主權衛生體系專家](healthcare/healthcare-sovereign-health-systems-agent.md) | UHC 職責契合、政府合作、雙市場順序 | 新興市場衛生專案與政府合作 |
+
+### 🔍 研究部
+
+面向文獻綜述與證據綜合的研究方法支援。
+
+| 智能體 | 專長 | 適用場景 |
+|--------|------|----------|
+| [研究綜合專家](research/research-synthesist.md) | 文獻綜述、來源分級、證據綜合 | 調研報告、決策前的證據梳理 |
 
 ### 🎯 戰略部
 
@@ -1019,7 +1169,7 @@ NousResearch 的開源 AI 智能體框架，支援技能系統、子代理編排
 > ./scripts/install.sh --tool hermes --category engineering --category design
 > ```
 >
-> 可選分類：`academic, blender, company, design, engineering, finance, game-development, godot, hr, legal, marketing, paid-media, product, project-management, roblox-studio, sales, spatial-computing, specialized, supply-chain, support, testing, unity, unreal-engine`。
+> 可選分類：`academic, blender, company, design, engineering, finance, game-development, gis, godot, healthcare, hr, legal, marketing, paid-media, product, project-management, research, roblox-studio, sales, security, spatial-computing, specialized, supply-chain, support, testing, unity, unreal-engine`。
 >
 > Hermes CLI 本身沒有此限制，全量安裝可以繼續使用。
 </details>
@@ -1073,7 +1223,7 @@ DEERFLOW_SKILLS_DIR=/path/to/deerflow/skills/custom ./scripts/install.sh --tool 
 
 ## 🇨🇳 中國市場原創智能體
 
-除翻譯外，本專案包含 **63 個原創智能體**，專為中國平臺和業務場景打造：
+除翻譯外，本專案包含 **67 個原創智能體**，專為中國平臺和業務場景打造：
 
 - **平臺運營**：小紅書、抖音、微信公眾號/影片號/小程式、B站、快手、微博、知乎
 - **企業協作**：飛書、釘釘整合開發
@@ -1139,7 +1289,7 @@ DEERFLOW_SKILLS_DIR=/path/to/deerflow/skills/custom ./scripts/install.sh --tool 
 
 | 專案 | 定位 | 一句話 |
 |------|------|-------|
-| **本專案**（agency-agents-zh） ![](https://img.shields.io/github/stars/jnMetaCode/agency-agents-zh?style=flat&label=⭐) | 🎭 專家角色庫 | 277 個**即插即用** AI 專家，含 64 中國原創（小紅書 / 抖音 / 飛書 / 釘釘 / Qt 上位機 / 機械設計） |
+| **本專案**（agency-agents-zh） ![](https://img.shields.io/github/stars/jnMetaCode/agency-agents-zh?style=flat&label=⭐) | 🎭 專家角色庫 | 328 個**即插即用** AI 專家，含 67 中國原創（小紅書 / 抖音 / 飛書 / 釘釘 / Qt 上位機 / 機械設計） |
 | [agency-orchestrator](https://github.com/jnMetaCode/agency-orchestrator) ![](https://img.shields.io/github/stars/jnMetaCode/agency-orchestrator?style=flat&label=⭐) | 🚀 編排引擎 | 一句話 → 276 專家協作，**幾分鐘出方案**（15 種大模型 / 11 種免 key） |
 | [superpowers-zh](https://github.com/jnMetaCode/superpowers-zh) ![](https://img.shields.io/github/stars/jnMetaCode/superpowers-zh?style=flat&label=⭐) | 🧠 工作方法論 | 20 個 skills 教 AI 怎麼幹活（TDD / 除錯 / 程式碼審查等） |
 | [ai-coding-guide](https://github.com/jnMetaCode/ai-coding-guide) ![](https://img.shields.io/github/stars/jnMetaCode/ai-coding-guide?style=flat&label=⭐) | 📖 實戰教程 | 66 個 Claude Code 技巧 + 10 款工具最佳實踐 + 配置模板 |
@@ -1166,7 +1316,7 @@ MIT License — 自由使用，商業或個人均可。
 
 <div align="center">
 
-**277 個 AI 專家角色，20 種工具支援，即裝即用**
+**328 個 AI 專家角色，20 種工具支援，即裝即用**
 
 [⭐ Star 本專案](https://github.com/jnMetaCode/agency-agents-zh) · [提交 Issue](https://github.com/jnMetaCode/agency-agents-zh/issues) · [貢獻程式碼](https://github.com/jnMetaCode/agency-agents-zh/pulls)
 

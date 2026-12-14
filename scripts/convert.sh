@@ -53,8 +53,8 @@ OUT_DIR="$REPO_ROOT/integrations"
 TODAY="$(date +%Y-%m-%d)"
 
 AGENT_DIRS=(
-  academic company design engineering finance game-development gis hr legal marketing paid-media sales product
-  project-management security supply-chain testing support spatial-computing specialized
+  academic company design engineering finance game-development gis healthcare hr legal marketing paid-media sales product
+  project-management research security supply-chain testing support spatial-computing specialized
 )
 
 # --- 用法 ---
@@ -436,12 +436,14 @@ get_qoder_tools() {
     finance)            echo "Read, Write, WebSearch" ;;
     game-development)   echo "Read, Bash, Edit, Write" ;;
     gis)                echo "Read, Bash, Edit, Write, WebFetch" ;;
+    healthcare)         echo "Read, Write, WebSearch, WebFetch" ;;
     hr)                 echo "Read, Write, WebFetch" ;;
     legal)              echo "Read, Write, WebFetch" ;;
     marketing)          echo "Read, Write, WebSearch, WebFetch" ;;
     paid-media)         echo "Read, Write, WebSearch" ;;
     product)            echo "Read, Write, WebSearch, WebFetch" ;;
     project-management) echo "Read, Write, Bash" ;;
+    research)           echo "Read, Write, WebSearch, WebFetch" ;;
     sales)              echo "Read, Write, WebFetch, WebSearch" ;;
     security)           echo "Read, Grep, Glob, Bash, Edit, Write" ;;
     spatial-computing)  echo "Read, Bash, Edit, Write" ;;
@@ -814,12 +816,14 @@ HEREDOC
   if [[ "$tool" == "all" || "$tool" == "aider" ]]; then
     mkdir -p "$OUT_DIR/aider"
     cp "$AIDER_TMP" "$OUT_DIR/aider/CONVENTIONS.md"
-    info "已写入 integrations/aider/CONVENTIONS.md"
+    chmod 644 "$OUT_DIR/aider/CONVENTIONS.md"  # mktemp 建的文件是 600，复制后会沿用
+    info "已写入 $OUT_DIR/aider/CONVENTIONS.md"
   fi
   if [[ "$tool" == "all" || "$tool" == "windsurf" ]]; then
     mkdir -p "$OUT_DIR/windsurf"
     cp "$WINDSURF_TMP" "$OUT_DIR/windsurf/.windsurfrules"
-    info "已写入 integrations/windsurf/.windsurfrules"
+    chmod 644 "$OUT_DIR/windsurf/.windsurfrules"
+    info "已写入 $OUT_DIR/windsurf/.windsurfrules"
   fi
 
   echo ""
