@@ -12,8 +12,8 @@ const emit = defineEmits(['select', 'home']);
     <div class="logo" @click="emit('home')">
       <span class="logo-emoji">🤖</span>
       <div class="logo-text">
-        <strong>Agency Agents</strong>
-        <small>智能体展览馆</small>
+        <strong>AI 专家角色库</strong>
+        <small>为你的任务，找到合适的 AI 专家</small>
       </div>
     </div>
 
@@ -41,7 +41,7 @@ const emit = defineEmits(['select', 'home']);
     </nav>
 
     <div class="sidebar-footer">
-      共 {{ total }} 个智能体 · {{ categories.length }} 个分类
+      共 {{ total }} 个专家角色 · {{ categories.length }} 个分类
     </div>
   </aside>
 </template>

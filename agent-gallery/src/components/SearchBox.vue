@@ -36,8 +36,8 @@ onBeforeUnmount(() => window.removeEventListener('keydown', onGlobalKeydown));
       ref="inputRef"
       :value="modelValue"
       type="text"
-      aria-label="搜索智能体"
-      placeholder="搜索智能体名称、描述、文件路径…"
+      aria-label="搜索专家角色"
+      placeholder="搜索专家角色名称、描述、文件路径…"
       @input="emit('update:modelValue', $event.target.value)"
     />
     <kbd v-if="!modelValue" class="search-kbd">/</kbd>

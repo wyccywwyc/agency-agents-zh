@@ -4,10 +4,10 @@ import { customAgents } from './useCustomAgents.js';
 
 const { agents: builtInAgents, categories: baseCategories } = data;
 
-// 自定义智能体排在最前，其余沿用构建期生成的内置数据
+// 自定义专家角色排在最前，其余沿用构建期生成的内置数据
 const allAgents = computed(() => [...customAgents.value, ...builtInAgents]);
 
-// 分类计数随自定义智能体动态变化，避免侧边栏数量与列表不一致
+// 分类计数随自定义专家角色动态变化，避免侧边栏数量与列表不一致
 const categories = computed(() =>
   baseCategories.map((c) => ({
     ...c,
@@ -39,7 +39,7 @@ const filteredAgents = computed(() => {
 });
 
 const activeCategoryName = computed(() => {
-  if (activeCategory.value === 'all') return '全部智能体';
+  if (activeCategory.value === 'all') return '全部专家角色';
   return categories.value.find((c) => c.id === activeCategory.value)?.name || '';
 });
 

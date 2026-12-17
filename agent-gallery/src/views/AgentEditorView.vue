@@ -107,7 +107,7 @@ function onSave() {
   const prompt = form.value.prompt;
 
   if (!name) {
-    error.value = '请填写智能体名称';
+    error.value = '请填写专家角色名称';
     return;
   }
   if (!prompt.trim()) {
@@ -162,7 +162,7 @@ function onDelete() {
       <button class="btn ghost" @click="onCancel">
         <span>←</span> 返回列表
       </button>
-      <h1>{{ isEditing ? '编辑智能体' : '新建智能体' }}</h1>
+      <h1>{{ isEditing ? '编辑专家角色' : '新建专家角色' }}</h1>
     </header>
 
     <form class="editor-form" @submit.prevent="onSave">
@@ -192,7 +192,7 @@ function onDelete() {
           id="agent-desc"
           v-model="form.description"
           rows="2"
-          placeholder="一句话说明这个智能体擅长什么"
+          placeholder="一句话说明这个专家角色擅长什么"
         ></textarea>
       </div>
 
@@ -222,7 +222,7 @@ function onDelete() {
 
     <div v-if="showLeaveDialog" class="modal-mask" @click.self="cancelLeave">
       <div class="modal" role="dialog" aria-modal="true" aria-labelledby="leave-title">
-        <h2 id="leave-title">{{ isEditing ? '放弃未保存的修改？' : '关闭新建智能体页面？' }}</h2>
+        <h2 id="leave-title">{{ isEditing ? '放弃未保存的修改？' : '关闭新建专家角色页面？' }}</h2>
         <p>当前填写的内容还没有保存，离开后不会保留。</p>
         <div class="modal-actions">
           <button type="button" class="btn ghost" @click="cancelLeave">继续编辑</button>

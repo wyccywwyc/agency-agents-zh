@@ -13,11 +13,11 @@ const { findAgentById } = useAgents();
 
 const agent = computed(() => findAgentById(props.id));
 
-const BASE_TITLE = 'Agency Agents 智能体展览馆';
+const BASE_TITLE = 'AI 专家角色库';
 
 // 标题随详情同步，便于多标签与读屏识别
 watchEffect(() => {
-  if (agent.value) document.title = `${agent.value.name} · 智能体展览馆`;
+  if (agent.value) document.title = `${agent.value.name} · AI 专家角色库`;
 });
 
 // 非法或已下线的 id 直接回列表

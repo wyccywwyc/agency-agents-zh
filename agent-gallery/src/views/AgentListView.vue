@@ -47,7 +47,7 @@ const {
           清除筛选
         </button>
         <RouterLink class="btn primary new-btn" :to="{ name: 'agent-new' }">
-          ＋ 新建智能体
+          ＋ 新建专家角色
         </RouterLink>
       </div>
     </div>
@@ -57,7 +57,7 @@ const {
     </div>
     <div v-else class="empty-state">
       <div class="empty-emoji">🫥</div>
-      <p>没有找到匹配的智能体</p>
+      <p>没有找到匹配的专家角色</p>
       <button class="btn primary" @click="clearFilters">清除筛选条件</button>
     </div>
   </div>
